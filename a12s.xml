@@ -10,7 +10,7 @@
            revision="android-4.19-stable"
            clone-depth="1" />
   <remote  name="universal3830-playgrnd"
-           fetch="https://github.com/universal3830-playgrnd"
+           fetch="ssh://git@github.com/universal3830-playgrnd"
            revision="lineage-23.2"
            clone-depth="1" />
 
@@ -29,7 +29,6 @@
   <project name="android_device_samsung_slsi_sepolicy" path="device/samsung_slsi/sepolicy" remote="LineageOS-git" />
   <project name="android_hardware_samsung" path="hardware/samsung" remote="LineageOS-git" />
   <project name="android_hardware_samsung_slsi_libbt" path="hardware/samsung_slsi/libbt" remote="LineageOS-git" />
-  <project name="android_hardware_samsung_slsi_nfc" path="hardware/samsung_slsi/nfc" remote="LineageOS-git" />
   <project name="android_hardware_samsung_slsi_scsc_wifibt_wifi_hal" path="hardware/samsung_slsi/scsc_wifibt/wifi_hal" remote="LineageOS-git" />
   <project name="android_hardware_samsung_slsi_scsc_wifibt_wpa_supplicant_lib" path="hardware/samsung_slsi/scsc_wifibt/wpa_supplicant_lib" remote="LineageOS-git" />
 
