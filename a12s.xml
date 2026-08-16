@@ -26,6 +26,7 @@
   <project name="android_kernel_samsung_a12s" path="kernel/samsung/a12s" remote="rsuntk-git" />
 
   <!-- SLSI -->
+  <project name="android_hardware_samsung_slsi_nfc" path="hardware/samsung_slsi/nfc" remote="LineageOS-git" />
   <project name="android_device_samsung_slsi_sepolicy" path="device/samsung_slsi/sepolicy" remote="LineageOS-git" />
   <project name="android_hardware_samsung" path="hardware/samsung" remote="LineageOS-git" />
   <project name="android_hardware_samsung_slsi_libbt" path="hardware/samsung_slsi/libbt" remote="LineageOS-git" />
