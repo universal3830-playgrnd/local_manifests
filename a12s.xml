@@ -7,7 +7,7 @@
            clone-depth="1" />
   <remote  name="rsuntk-git"
            fetch="https://github.com/rsuntk"
-           revision="android-4.19-stable"
+           revision="lineage-23.2"
            clone-depth="1" />
   <remote  name="universal3830-playgrnd"
            fetch="ssh://git@github.com/universal3830-playgrnd"
