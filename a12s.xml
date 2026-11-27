@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest>
+
+  <remote  name="lineage-git"
+           fetch="https://github.com/LineageOS"
+           revision="lineage-24.0" clone-depth="1" />
+
+  <remote  name="playgrnd-git"
+           fetch="ssh://git@github.com/universal3830-playgrnd"
+           revision="lineage-24.0" clone-depth="1" />
+
+  <remote  name="rsuntk-git"
+           fetch="https://github.com/rsuntk" clone-depth="1" />
+
+   <!-- Device -->
+  <project name="android_device_samsung_a12s" path="device/samsung/a12s" remote="playgrnd-git" />
+  <project name="android_device_samsung_a12s-common" path="device/samsung/a12s-common" remote="playgrnd-git" />
+
+  <!-- Vendor -->
+  <project name="proprietary_vendor_samsung_a12s" path="vendor/samsung/a12s" remote="playgrnd-git" />
+  <project name="proprietary_vendor_samsung_a12s-common" path="vendor/samsung/a12s-common" remote="playgrnd-git" />
+
+  <!-- Kernel -->
+  <project name="android_kernel_samsung_exynos850-5.10" path="kernel/samsung/exynos850-5.10" remote="rsuntk-git" revision="android13-5.10-lts" />
+
+  <!-- SLSI -->
+  <project name="android_device_samsung_slsi_sepolicy" path="device/samsung_slsi/sepolicy" remote="lineage-git" />
+  <project name="android_hardware_samsung" path="hardware/samsung" remote="lineage-git" />
+  <project name="android_hardware_samsung_slsi_libbt" path="hardware/samsung_slsi/libbt" remote="lineage-git" />
+  <project name="android_hardware_samsung_slsi_nfc" path="hardware/samsung_slsi/nfc" remote="lineage-git" />
+  <project name="android_hardware_samsung_slsi_scsc_wifibt_wifi_hal" path="hardware/samsung_slsi/scsc_wifibt/wifi_hal" remote="lineage-git" />
+  <project name="android_hardware_samsung_slsi_scsc_wifibt_wpa_supplicant_lib" path="hardware/samsung_slsi/scsc_wifibt/wpa_supplicant_lib" remote="lineage-git" />
+
+  <!-- SLSI-Linaro -->
+  <project name="android_hardware_samsung_slsi-linaro_config" path="hardware/samsung_slsi-linaro/config" remote="lineage-git" />
+  <project name="android_hardware_samsung_slsi-linaro_exynos" path="hardware/samsung_slsi-linaro/exynos" remote="lineage-git" />
+  <project name="android_hardware_samsung_slsi-linaro_exynos5" path="hardware/samsung_slsi-linaro/exynos5" remote="lineage-git" />
+  <project name="android_hardware_samsung_slsi-linaro_graphics" path="hardware/samsung_slsi-linaro/graphics" remote="lineage-git" />
+  <project name="android_hardware_samsung_slsi-linaro_interfaces" path="hardware/samsung_slsi-linaro/interfaces" remote="lineage-git" />
+  <project name="android_hardware_samsung_slsi-linaro_openmax" path="hardware/samsung_slsi-linaro/openmax" remote="lineage-git" />
+
+</manifest>
